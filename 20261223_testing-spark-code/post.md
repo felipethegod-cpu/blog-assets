@@ -8,7 +8,7 @@ tags:
 - dataengineering
 series: Pragmatic Pytest for Data Engineers
 cover_image: cover.png
-publish_at: '2027-01-12T09:00:00-03:00'
+publish_at: null
 ---
 
 In the first four parts of this series we tested plain Python. Then someone opens the repository with the Spark jobs, and the tests stop there, with the usual reason: "Spark is hard to test".
