@@ -8,7 +8,7 @@ tags:
 - performance
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-02-16T09:00:00-03:00'
+publish_at: null
 ---
 
 A table that receives a little data every few minutes ends up with thousands of tiny files. Each query has to list and open them all, and most of the time goes into opening files, not reading data.
