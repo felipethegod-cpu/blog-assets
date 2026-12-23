@@ -96,14 +96,7 @@ I wrote the expected rows in a different order on purpose. The test passes, beca
 
 When something is wrong, the error shows the rows:
 
-```text
-[DIFFERENT_ROWS] Results do not match: ( 100.00000 % )
-*** actual ***
-! Row(id=1, net=97.0)
-
-*** expected ***
-! Row(id=1, net=96.0)
-```
+![A failed test in the terminal. pytest marks the row with id 1: the actual value is 97.0 and the expected value is 96.0. The row with id 3 matches.](failed-test.png)
 
 It needs pandas installed, so add it to your development dependencies.
 
