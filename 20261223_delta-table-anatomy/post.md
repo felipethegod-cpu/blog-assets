@@ -122,6 +122,8 @@ Restoring is one more commit that adds and removes files. It does not erase what
 spark.read.parquet("spark-warehouse/orders").count()  # 6
 ```
 
+![JupyterLab with the orders folder open: one _delta_log folder and four Parquet files. In the notebook, the table has 2 rows, and reading the folder as Parquet returns 6.](folder-and-notebook.png)
+
 Six rows, for a table that has two. Without the log, you read every version at once, and nothing fails. If a Glue crawler or a script treats a Delta folder as plain Parquet, the numbers are wrong in silence.
 
 **Thinking `DELETE` erases data.** The row leaves the table, not the disk. If you delete someone's personal data for legal reasons, it only goes away when `VACUUM` removes the old files, after the retention period. We will get to it later in this series.
