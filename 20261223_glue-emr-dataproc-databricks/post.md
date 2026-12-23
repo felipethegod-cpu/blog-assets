@@ -8,7 +8,7 @@ tags:
 - dataengineering
 series: Data Platforms on AWS and Google Cloud
 cover_image: cover.png
-publish_at: '2027-03-02T09:00:00-03:00'
+publish_at: null
 ---
 
 The same PySpark script can run on Glue, EMR, Dataproc or Databricks with few changes. So the choice is not about Spark. It is about who takes care of the machines, how you pay, and how much of a platform you get around the job.
