@@ -8,7 +8,7 @@ tags:
 - dataengineering
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-02-02T09:00:00-03:00'
+publish_at: null
 ---
 
 Your job loads the orders of the day. It fails at the last step, the orchestrator retries it, and now every order is there twice.
