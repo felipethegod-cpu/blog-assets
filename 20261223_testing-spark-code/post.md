@@ -98,7 +98,7 @@ When something is wrong, the error shows the rows:
 
 ![A failed test in the terminal. pytest marks the row with id 1: the actual value is 97.0 and the expected value is 96.0. The row with id 3 matches.](failed-test.png)
 
-It needs pandas, so add `"pandas<3"` to your development dependencies. The limit matters: with PySpark 4.3.0 and pandas 3, the import inside `assertDataFrameEqual` fails with `ImportError: cannot import name 'DateOffset'`.
+You do not need pandas for this. But if your project already has pandas 3 and pyarrow, PySpark 4.3.0 fails here with `ImportError: cannot import name 'DateOffset'`, because it does not fully support pandas 3 yet. In that case, keep `"pandas<3"` until Spark catches up.
 
 Notice the three rows of input. Each one is there for a reason: a paid order, a cancelled one, and another paid one to prove that the filter does not keep only the first. A sample of a thousand production rows tests less than this, and explains nothing to who reads it.
 
