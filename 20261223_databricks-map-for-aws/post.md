@@ -8,7 +8,7 @@ tags:
 - beginners
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-01-19T09:00:00-03:00'
+publish_at: null
 ---
 
 I come from AWS: S3, Glue, Athena, Airflow. Now I am learning Databricks, and the hard part at the beginning is not Spark. It is the names: Unity Catalog, Lakeflow, SQL warehouses, Auto Loader, DBUs.
