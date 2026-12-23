@@ -68,13 +68,7 @@ WHEN NOT MATCHED THEN INSERT *
 
 Now run the same `MERGE` again. This is what it returns:
 
-```text
-+-----------------+----------------+----------------+-----------------+
-|num_affected_rows|num_updated_rows|num_deleted_rows|num_inserted_rows|
-+-----------------+----------------+----------------+-----------------+
-|                0|               0|               0|                0|
-+-----------------+----------------+----------------+-----------------+
-```
+![A notebook that runs the same MERGE twice. The first run affects 2 rows, one updated and one inserted. The retry affects 0 rows.](merge-twice.png)
 
 Zero rows touched. That is the result you want from a retry.
 
