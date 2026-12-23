@@ -81,6 +81,10 @@ file 5: 4039 to 4999
 
 A query for `customer = 42` needs file 1 and nothing else. One file of five, and in a table with thousands of files the proportion is what makes the difference.
 
+You can check it in the **SQL / DataFrame** tab of the Spark UI. This is the scan step of that query, before and after:
+
+![Two scan steps from the Spark UI. Before, the query reads 100 files and 400,000 rows. After OPTIMIZE and ZORDER, it reads 1 file and 75,116 rows.](spark-ui-files-read.png)
+
 ## ZORDER or liquid clustering?
 
 `ZORDER` works, but you have to repeat the columns in every `OPTIMIZE`, and it rewrites a lot. The newer option is **liquid clustering**, where the choice belongs to the table:
