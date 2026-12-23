@@ -8,7 +8,7 @@ tags:
 - python
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-01-26T09:00:00-03:00'
+publish_at: null
 ---
 
 Parquet files cannot be edited. Yet a Delta table, which is made of Parquet files, accepts `UPDATE` and `DELETE`, keeps old versions, and never shows you a half-written job.
