@@ -101,15 +101,7 @@ An Airflow DAG with the same mistake would be valid, and fail during the night. 
 spark-pipelines run
 ```
 
-```text
-Flow spark_catalog.default.bronze_orders is RUNNING.
-Flow spark_catalog.default.bronze_orders has COMPLETED.
-Flow spark_catalog.default.silver_orders is RUNNING.
-Flow spark_catalog.default.silver_orders has COMPLETED.
-Flow spark_catalog.default.gold_sales is RUNNING.
-Flow spark_catalog.default.gold_sales has COMPLETED.
-Run is COMPLETED.
-```
+![Terminal output of the pipeline run. Bronze runs and completes, then silver, then gold, and the run is completed.](pipeline-run.png)
 
 Nobody told Spark that gold comes after silver, not even across a Python file and a SQL file. It read the queries and found out.
 
