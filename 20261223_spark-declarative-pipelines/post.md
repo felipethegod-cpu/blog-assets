@@ -8,7 +8,7 @@ tags:
 - dataengineering
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-02-23T09:00:00-03:00'
+publish_at: null
 ---
 
 In the medallion post, the last block of code ran three writes in the right order: bronze, silver, gold. With three tables that is easy. With forty, the order becomes a DAG that someone has to maintain, and a missing dependency becomes a table with yesterday's data.
