@@ -8,7 +8,7 @@ tags:
 - dataengineering
 series: Databricks from Scratch for AWS Data Engineers
 cover_image: cover.png
-publish_at: '2027-02-09T09:00:00-03:00'
+publish_at: null
 ---
 
 Everyone draws the medallion architecture the same way: three boxes, bronze, silver and gold, with arrows between them. The questions start when you open the editor. Do I cast types in bronze? Where do duplicates go away? Is a join silver or gold?
